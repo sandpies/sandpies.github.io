@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sandpies · AI Video Director</title>
+<meta name="description" content="sandpies: AI video director and creative technologist. Music videos, short drama, and the tools behind them.">
+<meta property="og:title" content="sandpies · AI Video Director">
+<meta property="og:image" content="media/10_Nukero.jpg">
+<style>
+:root { --bg:#0f1012; --panel:#17181b; --line:#26282d; --text:#e8e9ec; --dim:#8d9098; --accent:#c6f432; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; }
+body { background:var(--bg); color:var(--text); font:16px/1.55 "Segoe UI", Inter, system-ui, sans-serif; }
+a { color:inherit; }
+.wrap { max-width:1180px; margin:0 auto; padding:0 24px; }
+nav { position:sticky; top:0; z-index:5; background:rgba(15,16,18,.85); backdrop-filter:blur(8px); border-bottom:1px solid var(--line); }
+nav .wrap { display:flex; justify-content:space-between; align-items:center; height:56px; }
+nav b { letter-spacing:.04em; }
+nav b i { font-style:normal; color:var(--accent); }
+nav ul { display:flex; gap:22px; list-style:none; font-size:14px; }
+nav a { text-decoration:none; color:var(--dim); }
+nav a:hover { color:var(--text); }
+
+.hero { position:relative; min-height:78vh; display:flex; align-items:flex-end; overflow:hidden; }
+.hero video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:.7; }
+.hero::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(15,16,18,.1) 30%, var(--bg)); }
+.hero .wrap { width:100%; position:relative; z-index:1; padding-bottom:64px; }
+.hero h1 { font-size:clamp(44px,8vw,96px); line-height:.95; font-weight:800; letter-spacing:-.02em; }
+.hero h1 span { font-weight:300; }
+.role { margin-top:14px; font-size:clamp(16px,2.2vw,22px); color:var(--accent); font-weight:600; }
+.role::before { content:""; display:inline-block; width:36px; height:5px; background:var(--accent); vertical-align:middle; margin-right:12px; }
+.hero p { max-width:620px; margin-top:16px; color:#c9cbd0; }
+.cta { display:flex; gap:12px; margin-top:24px; flex-wrap:wrap; }
+.btn { display:inline-block; padding:10px 18px; border-radius:999px; text-decoration:none; font-weight:600; font-size:14px; border:1px solid var(--line); }
+.btn.main { background:var(--accent); color:#111; border-color:var(--accent); }
+
+section { padding:72px 0 24px; }
+h2 { font-size:13px; letter-spacing:.22em; text-transform:uppercase; display:flex; align-items:center; gap:14px; margin-bottom:8px; }
+h2::after { content:""; flex:1; height:1px; background:var(--line); }
+.lede { color:var(--dim); max-width:720px; margin-bottom:28px; }
+
+.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:18px; }
+.card { background:var(--panel); border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+.card .media { position:relative; aspect-ratio:16/9; background:#000; }
+.card video { width:100%; height:100%; object-fit:cover; display:block; }
+.card .meta { padding:12px 14px 14px; display:flex; justify-content:space-between; align-items:baseline; gap:10px; }
+.card .meta b { font-size:15px; }
+.card .meta small { color:var(--dim); font-size:12.5px; display:block; }
+.card .meta a { font-size:12.5px; color:var(--accent); text-decoration:none; white-space:nowrap; }
+.num { position:absolute; left:10px; top:8px; font:700 12px/1 ui-monospace, monospace; color:#111; background:var(--accent); padding:4px 6px; border-radius:4px; }
+
+.split { display:grid; grid-template-columns:1.1fr 1fr; gap:28px; align-items:start; }
+.panel { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:22px 24px; }
+.panel ul { padding-left:18px; color:#c9cbd0; }
+.panel li { margin-bottom:6px; }
+.panel li::marker { color:var(--accent); }
+.tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
+.tags span { border:1px solid var(--line); border-radius:999px; padding:3px 11px; font-size:13px; color:#c9cbd0; }
+
+.about { max-width:760px; }
+.about img { width:160px; height:160px; border-radius:50%; object-fit:cover; border:5px solid var(--accent); }
+footer { padding:56px 0 40px; color:var(--dim); font-size:14px; border-top:1px solid var(--line); margin-top:56px; }
+footer a { color:var(--accent); text-decoration:none; }
+
+@media (max-width:760px) {
+  nav ul { display:none; }
+  .split, .about { grid-template-columns:1fr; }
+  .about img { width:120px; height:120px; }
+}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap"><b>SAND<i>PIES</i></b>
+  <ul><li><a href="#work">Work</a></li><li><a href="#tools">Tools</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
+</div></nav>
+
+<header class="hero">
+  <video src="media/08_Barabara.mp4" poster="media/08_Barabara.jpg" autoplay muted loop playsinline></video>
+  <div class="wrap">
+    <h1>sand<span>pies</span></h1>
+    <div class="role">AI Video Director &amp; Creative Technologist</div>
+    <p>Music videos, short drama and commercial work made with generative video, from concept and shot design
+    to edit, colour and post. I also build the tools behind them.</p>
+    <div class="cta"><a class="btn main" href="#work">See the work</a><a class="btn" href="#contact">Get in touch</a></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="work">
+    <h2>KYO &middot; AI Music-Video Album</h2>
+    <p class="lede">A 10-track album of AI music videos with one recurring character: treatment, lyric-timed shot
+    plans, character and location design, generation, edit, grade, titles and effects, all done by me.
+    Hover or tap to play the previews.</p>
+    <div class="grid" id="album"></div>
+  </section>
+
+  <section id="tools">
+    <h2>Tools I Build</h2>
+    <div class="split">
+      <div class="panel">
+        <h3 style="margin-bottom:8px">Hand-Tie-Clips</h3>
+        <p style="color:var(--dim);margin-bottom:12px">An open-source ComfyUI pipeline for long-form, multi-shot AI video, used by other creators.</p>
+        <ul>
+          <li>Chains many generations into one continuous film, with consistent characters across shots</li>
+          <li>Music-video mode: song lock, lyric timing, shot plans per beat</li>
+          <li>Built-in upscaling, a custom editing UI, and speed and memory optimisation</li>
+          <li>Published on GitHub, Hugging Face and the Comfy Registry</li>
+        </ul>
+        <div class="cta"><a class="btn main" href="https://github.com/sandpies/ComfyUI-Hand-Tie-Clips" target="_blank" rel="noopener">View on GitHub</a></div>
+      </div>
+      <div class="panel">
+        <h3 style="margin-bottom:8px">Director Workflow</h3>
+        <ul>
+          <li>Shot, camera and effects catalogs that keep framing and pacing deliberate</li>
+          <li>Character and location sheets for consistent casts and sets</li>
+          <li>Continuity sheets and automated plan checks that cut retakes before rendering</li>
+          <li>Post pass: titles, transitions, effects and grading, scripted and repeatable</li>
+        </ul>
+        <div class="tags"><span>ComfyUI</span><span>MiniMax H3</span><span>Flux</span><span>Topaz Video AI</span><span>ffmpeg</span><span>Python</span><span>JavaScript</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <div class="about">
+            <p style="color:#c9cbd0">I'm a self-taught AI video director, working in English and Mandarin.
+      Before video I spent over ten years in client-facing sales and coaching. That taught me to make work for an
+      audience: hook early, keep them watching, land the message.</p>
+    </div>
+  </section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h2 style="color:var(--text)">Contact</h2>
+  <p style="margin-top:12px">For work enquiries, use the contact details on my CV. &middot; GitHub: <a href="https://github.com/sandpies" target="_blank" rel="noopener">sandpies</a></p>
+  <p style="margin-top:20px;font-size:12.5px">&copy; 2026 sandpies</p>
+</div></footer>
+
+<script>
+// Track list. Add a YouTube link to "yt" once a full video is uploaded; the
+// "Watch full" link appears by itself.
+const TRACKS = [
+  { n: "02", file: "02_KuruKuru", title: "Kuru Kuru", sub: "Spin",       yt: "" },
+  { n: "03", file: "03_UeE",      title: "Ue E",      sub: "Upward",     yt: "" },
+  { n: "04", file: "04_Tomare",   title: "Tomare",    sub: "Stop",       yt: "" },
+  { n: "05", file: "05_Yoko",     title: "Yoko",      sub: "Sideways",   yt: "" },
+  { n: "06", file: "06_Jiguzagu", title: "Jiguzagu",  sub: "Zigzag",     yt: "" },
+  { n: "07", file: "07_Ochiro",   title: "Ochiro",    sub: "Fall",       yt: "" },
+  { n: "08", file: "08_Barabara", title: "Barabara",  sub: "Scatter",    yt: "" },
+  { n: "09", file: "09_Pyon",     title: "Pyon",      sub: "Bounce",     yt: "" },
+  { n: "10", file: "10_Nukero",   title: "Nukero",    sub: "Break through", yt: "" },
+];
+const grid = document.getElementById("album");
+for (const t of TRACKS) {
+  const card = document.createElement("div");
+  card.className = "card";
+  card.innerHTML = `
+    <div class="media"><span class="num">${t.n}</span>
+      <video src="media/${t.file}.mp4" poster="media/${t.file}.jpg" muted loop playsinline preload="none"></video></div>
+    <div class="meta"><div><b>${t.title}</b><small>${t.sub}</small></div>
+      ${t.yt ? `<a href="${t.yt}" target="_blank" rel="noopener">Watch full &rarr;</a>` : ""}</div>`;
+  const v = card.querySelector("video");
+  card.addEventListener("mouseenter", () => v.play().catch(() => {}));
+  card.addEventListener("mouseleave", () => v.pause());
+  card.addEventListener("click", () => (v.paused ? v.play() : v.pause()));
+  grid.appendChild(card);
+}
+// On phones there is no hover: play whatever is on screen.
+if (matchMedia("(hover: none)").matches) {
+  const io = new IntersectionObserver((es) => es.forEach((e) =>
+    e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause()), { threshold: 0.6 });
+  grid.querySelectorAll("video").forEach((v) => io.observe(v));
+}
+</script>
+</body>
+</html>
