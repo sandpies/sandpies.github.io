@@ -58,6 +58,8 @@ h2::after { content:""; flex:1; height:1px; background:var(--line); }
 .tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
 .tags span { border:1px solid var(--line); border-radius:999px; padding:3px 11px; font-size:13px; color:#c9cbd0; }
 
+.adsplit { grid-template-columns:minmax(0,360px) 1fr; }
+.admedia video { width:100%; aspect-ratio:9/16; border-radius:12px; background:#000; display:block; border:1px solid var(--line); }
 .about { max-width:760px; }
 .about img { width:160px; height:160px; border-radius:50%; object-fit:cover; border:5px solid var(--accent); }
 footer { padding:56px 0 40px; color:var(--dim); font-size:14px; border-top:1px solid var(--line); margin-top:56px; }
@@ -73,7 +75,7 @@ footer a { color:var(--accent); text-decoration:none; }
 <body>
 
 <nav><div class="wrap"><b>SAND<i>PIES</i></b>
-  <ul><li><a href="#work">Work</a></li><li><a href="#tools">Tools</a></li><li><a href="#models">Models</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
+  <ul><li><a href="#work">Work</a></li><li><a href="#ads">Ads</a></li><li><a href="#tools">Tools</a></li><li><a href="#models">Models</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
 </div></nav>
 
 <header class="hero">
@@ -94,6 +96,22 @@ footer a { color:var(--accent); text-decoration:none; }
     plans, character and location design, generation, edit, grade, titles and effects, all done by me.
     Hover or tap to play the previews.</p>
     <div class="grid" id="album"></div>
+  </section>
+
+  <section id="ads">
+    <h2>Commercial &middot; Spec Ad</h2>
+    <div class="split adsplit">
+      <div class="admedia"><video src="media/mosu_ad.mp4" poster="media/mosu_ad.jpg" controls playsinline preload="metadata"></video></div>
+      <div class="panel">
+        <b>MOSU 沫素 Sparkling Oolong</b><br><small style="color:var(--dim)">20 s vertical &middot; Mandarin VO &middot; invented brand, spec work</small>
+        <ul style="margin-top:14px">
+          <li>Brand, product design, script and shot list written by me: a sticky 34&deg;C HDB noon that turns cool at the first sip.</li>
+          <li>Product packshots, talent sheet and location plates generated as references, then the ad rendered in one pass from tagged references.</li>
+          <li>Hook in the first 2 seconds, product in hand by 5 seconds, end card with a call to action: the structure short-video ads need.</li>
+        </ul>
+        <div class="tags"><span>FLUX 3.1 Image</span><span>FLUX 3.1 Video</span><span>9:16</span><span>Bilingual</span></div>
+      </div>
+    </div>
   </section>
 
   <section id="tools">
