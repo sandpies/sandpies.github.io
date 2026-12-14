@@ -95,6 +95,7 @@ footer a { color:var(--accent); text-decoration:none; }
     <p class="lede">A 10-track album of AI music videos with one recurring character: treatment, lyric-timed shot
     plans, character and location design, generation, edit, grade, titles and effects, all done by me.
     Hover or tap to play the previews.</p>
+    <div class="cta" style="margin:0 0 20px"><a class="btn main" href="https://www.youtube.com/playlist?list=PLTqoFHkCwK_I" target="_blank" rel="noopener">Watch the full album on YouTube &rarr;</a></div>
     <div class="grid" id="album"></div>
   </section>
 
@@ -181,7 +182,7 @@ footer a { color:var(--accent); text-decoration:none; }
 
 <footer id="contact"><div class="wrap">
   <h2 style="color:var(--text)">Contact</h2>
-  <p style="margin-top:12px">For work enquiries, use the contact details on my CV. &middot; GitHub: <a href="https://github.com/sandpies" target="_blank" rel="noopener">sandpies</a></p>
+  <p style="margin-top:12px">For work enquiries, use the contact details on my CV. &middot; GitHub: <a href="https://github.com/sandpies" target="_blank" rel="noopener">sandpies</a> &middot; YouTube: <a href="https://www.youtube.com/@sandpies" target="_blank" rel="noopener">@sandpies</a></p>
   <p style="margin-top:20px;font-size:12.5px">&copy; 2026 sandpies</p>
 </div></footer>
 
@@ -189,15 +190,15 @@ footer a { color:var(--accent); text-decoration:none; }
 // Track list. Add a YouTube link to "yt" once a full video is uploaded; the
 // "Watch full" link appears by itself.
 const TRACKS = [
-  { n: "02", file: "02_KuruKuru", title: "Kuru Kuru", sub: "Spin",       yt: "" },
-  { n: "03", file: "03_UeE",      title: "Ue E",      sub: "Upward",     yt: "" },
-  { n: "04", file: "04_Tomare",   title: "Tomare",    sub: "Stop",       yt: "" },
-  { n: "05", file: "05_Yoko",     title: "Yoko",      sub: "Sideways",   yt: "" },
-  { n: "06", file: "06_Jiguzagu", title: "Jiguzagu",  sub: "Zigzag",     yt: "" },
-  { n: "07", file: "07_Ochiro",   title: "Ochiro",    sub: "Fall",       yt: "" },
-  { n: "08", file: "08_Barabara", title: "Barabara",  sub: "Scatter",    yt: "" },
-  { n: "09", file: "09_Pyon",     title: "Pyon",      sub: "Bounce",     yt: "" },
-  { n: "10", file: "10_Nukero",   title: "Nukero",    sub: "Break through", yt: "" },
+  { n: "02", file: "02_KuruKuru", title: "Kuru Kuru", sub: "Spin",       yt: "https://youtu.be/Spesny9rD5w" },
+  { n: "03", file: "03_UeE",      title: "Ue E",      sub: "Upward",     yt: "https://youtu.be/fBa2pc1TdMQ" },
+  { n: "04", file: "04_Tomare",   title: "Tomare",    sub: "Stop",       yt: "https://youtu.be/y4BaQcsVGjw" },
+  { n: "05", file: "05_Yoko",     title: "Yoko",      sub: "Sideways",   yt: "https://youtu.be/WngDdrTavYk" },
+  { n: "06", file: "06_Jiguzagu", title: "Jiguzagu",  sub: "Zigzag",     yt: "https://youtu.be/kQYiGm4_U7c" },
+  { n: "07", file: "07_Ochiro",   title: "Ochiro",    sub: "Fall",       yt: "https://youtu.be/Zv8PxqqmCyA" },
+  { n: "08", file: "08_Barabara", title: "Barabara",  sub: "Scatter",    yt: "https://youtu.be/3j3nEbFkKCo" },
+  { n: "09", file: "09_Pyon",     title: "Pyon",      sub: "Bounce",     yt: "https://youtu.be/ARVGLcFHmhQ" },
+  { n: "10", file: "10_Nukero",   title: "Nukero",    sub: "Break through", yt: "https://youtu.be/Mq_X79T9wGM" },
 ];
 const grid = document.getElementById("album");
 for (const t of TRACKS) {
